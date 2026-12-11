@@ -1,4 +1,7 @@
 ## Paysage VR
 
 ### Paul
-* [PaysageVR](./skybox/skybox.html)
+* [1](./skybox/skybox.html)
+
+### Melicia
+* [1](./skybox/skybox.html)
